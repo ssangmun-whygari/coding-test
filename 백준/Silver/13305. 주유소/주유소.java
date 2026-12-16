@@ -34,7 +34,7 @@ public class Main {
 
         long ans = 0;
         for (int i = 0; i < N - 1; i++) {
-            ans += (dist[i] * arr[i]);
+            ans += ((long) dist[i] * arr[i]);
         }
         System.out.print(ans);
     }    
